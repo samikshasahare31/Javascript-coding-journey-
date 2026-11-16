@@ -4,6 +4,6 @@ if (n > 0) {
 } else if (n < 0) {
     console.log("Negative");
 } else {
-    console.log("Zero");
+    console.log("Zero ");
 
 }

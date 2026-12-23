@@ -1,3 +1,5 @@
+// A Perfect Number is a positive number that is equal to the sum of its proper divisors (excluding itself).
+
 let n = 6;
 let sum = 0;
 for (let i = 1; i < n; i++) {

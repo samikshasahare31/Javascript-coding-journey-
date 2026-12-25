@@ -1,4 +1,4 @@
-let n = 5;
+// An Automorphic Number is a number whose square ends with the same number as the original number.let n = 5;
 let square = n * n;
 let digits = n.toString().length;
 let lastdigit = square % Math.pow(10, digits);

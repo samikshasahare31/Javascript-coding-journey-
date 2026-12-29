@@ -9,3 +9,4 @@ for (let i = 1; i <= n1 * n2; i++) {
 }
 console.log(lcm);
 
+// LCM  is the smallest positive number that is exactly divisible by two or more given numbers.
